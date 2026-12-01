@@ -31041,7 +31041,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": true
 					},
 					"regionOverrides": {
@@ -31069,7 +31069,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": true
 					},
 					"regionOverrides": {
@@ -31102,7 +31102,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": true
 					},
 					"regionOverrides": {
@@ -31130,7 +31130,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": true
 					},
 					"regionOverrides": {
@@ -227029,7 +227029,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227057,7 +227057,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227085,7 +227085,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227113,7 +227113,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227156,7 +227156,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227184,7 +227184,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227212,7 +227212,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227240,7 +227240,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227283,7 +227283,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227311,7 +227311,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227339,7 +227339,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -227367,7 +227367,7 @@
 					"regions": {
 						"jp": true,
 						"intl": true,
-						"usa": true,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -239944,7 +239944,7 @@
 			"category": "maimai",
 			"title": "ルミネイション",
 			"artist": "Room97 feat.藍来いあ.",
-			"bpm": null,
+			"bpm": 85,
 			"imageName": "24e82919005eb7ff493a1f5f910d7ab26822c166849f12b36482fae39f5e37f5.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-11-27",
@@ -239961,12 +239961,12 @@
 					"internalLevelValue": 3,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 155,
+						"hold": 10,
+						"slide": 4,
+						"touch": 8,
+						"break": 4,
+						"total": 181
 					},
 					"regions": {
 						"jp": true,
@@ -239989,12 +239989,12 @@
 					"internalLevelValue": 6,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 192,
+						"hold": 15,
+						"slide": 6,
+						"touch": 14,
+						"break": 4,
+						"total": 231
 					},
 					"regions": {
 						"jp": true,
@@ -240015,14 +240015,14 @@
 					"levelValue": 11.6,
 					"internalLevel": "11.9",
 					"internalLevelValue": 11.9,
-					"noteDesigner": null,
+					"noteDesigner": "Jack",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 305,
+						"hold": 45,
+						"slide": 40,
+						"touch": 14,
+						"break": 5,
+						"total": 409
 					},
 					"regions": {
 						"jp": true,
@@ -240043,14 +240043,14 @@
 					"levelValue": 13.6,
 					"internalLevel": "13.7",
 					"internalLevelValue": 13.7,
-					"noteDesigner": null,
+					"noteDesigner": "サファ太",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 253,
+						"hold": 34,
+						"slide": 65,
+						"touch": 4,
+						"break": 33,
+						"total": 389
 					},
 					"regions": {
 						"jp": true,
@@ -240071,7 +240071,7 @@
 			"category": "maimai",
 			"title": "Flare",
 			"artist": "Aut0＆ILusMin feat.羊羊",
-			"bpm": null,
+			"bpm": 83,
 			"imageName": "9fe4f01117c93b1e15b9c8f0b36d6cac47edd213bcf4e2ec7fae3f9d27c023a7.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-11-27",
@@ -240088,12 +240088,12 @@
 					"internalLevelValue": 3,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 123,
+						"hold": 13,
+						"slide": 3,
+						"touch": 11,
+						"break": 4,
+						"total": 154
 					},
 					"regions": {
 						"jp": true,
@@ -240116,12 +240116,12 @@
 					"internalLevelValue": 7.8,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 255,
+						"hold": 8,
+						"slide": 12,
+						"touch": 13,
+						"break": 2,
+						"total": 290
 					},
 					"regions": {
 						"jp": true,
@@ -240142,14 +240142,14 @@
 					"levelValue": 10,
 					"internalLevel": "10.5",
 					"internalLevelValue": 10.5,
-					"noteDesigner": null,
+					"noteDesigner": "けんけん法師",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 235,
+						"hold": 26,
+						"slide": 23,
+						"touch": 7,
+						"break": 14,
+						"total": 305
 					},
 					"regions": {
 						"jp": true,
@@ -240170,14 +240170,14 @@
 					"levelValue": 13.6,
 					"internalLevel": "13.7",
 					"internalLevelValue": 13.7,
-					"noteDesigner": null,
+					"noteDesigner": "はっぴー",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 184,
+						"hold": 14,
+						"slide": 94,
+						"touch": 3,
+						"break": 25,
+						"total": 320
 					},
 					"regions": {
 						"jp": true,
@@ -240198,7 +240198,7 @@
 			"category": "maimai",
 			"title": "Asthenosphere",
 			"artist": "溝口ゆうま（Yuma.Mizo） feat. 大瀬良あい",
-			"bpm": null,
+			"bpm": 184,
 			"imageName": "890d40c4ceabe2c4c87ea59c00e27c93ec4d59a96699181331ea59d28586f085.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-11-27",
@@ -240215,12 +240215,12 @@
 					"internalLevelValue": 4,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 178,
+						"hold": 17,
+						"slide": 4,
+						"touch": 7,
+						"break": 7,
+						"total": 213
 					},
 					"regions": {
 						"jp": true,
@@ -240243,12 +240243,12 @@
 					"internalLevelValue": 8,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 289,
+						"hold": 17,
+						"slide": 11,
+						"touch": 23,
+						"break": 4,
+						"total": 344
 					},
 					"regions": {
 						"jp": true,
@@ -240269,14 +240269,14 @@
 					"levelValue": 11.6,
 					"internalLevel": "11.8",
 					"internalLevelValue": 11.8,
-					"noteDesigner": null,
+					"noteDesigner": "せめんともり",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 392,
+						"hold": 47,
+						"slide": 35,
+						"touch": 17,
+						"break": 69,
+						"total": 560
 					},
 					"regions": {
 						"jp": true,
@@ -240297,14 +240297,14 @@
 					"levelValue": 13.6,
 					"internalLevel": "13.9",
 					"internalLevelValue": 13.9,
-					"noteDesigner": null,
+					"noteDesigner": "発光ビーバー",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 550,
+						"hold": 28,
+						"slide": 83,
+						"touch": 50,
+						"break": 44,
+						"total": 755
 					},
 					"regions": {
 						"jp": true,
@@ -240452,7 +240452,7 @@
 			"category": "niconico＆ボーカロイド",
 			"title": "物語たる迄",
 			"artist": "Mono. feat. るる",
-			"bpm": null,
+			"bpm": 204,
 			"imageName": "ecc5b743ac68209b034f02ad6d62866c6dcf4a713b5fbd13623f24cef4a3732b.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-11-27",
@@ -240469,12 +240469,12 @@
 					"internalLevelValue": 4,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 225,
+						"hold": 10,
+						"slide": 4,
+						"touch": 12,
+						"break": 4,
+						"total": 255
 					},
 					"regions": {
 						"jp": true,
@@ -240497,12 +240497,12 @@
 					"internalLevelValue": 8,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 345,
+						"hold": 25,
+						"slide": 6,
+						"touch": 13,
+						"break": 5,
+						"total": 394
 					},
 					"regions": {
 						"jp": true,
@@ -240523,14 +240523,14 @@
 					"levelValue": 11,
 					"internalLevel": "11.5",
 					"internalLevelValue": 11.5,
-					"noteDesigner": null,
+					"noteDesigner": "Jack",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 369,
+						"hold": 70,
+						"slide": 82,
+						"touch": 24,
+						"break": 31,
+						"total": 576
 					},
 					"regions": {
 						"jp": true,
@@ -240551,14 +240551,14 @@
 					"levelValue": 13.6,
 					"internalLevel": "13.7",
 					"internalLevelValue": 13.7,
-					"noteDesigner": null,
+					"noteDesigner": "発光ビーバー",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 539,
+						"hold": 38,
+						"slide": 108,
+						"touch": 86,
+						"break": 41,
+						"total": 812
 					},
 					"regions": {
 						"jp": true,
@@ -240579,7 +240579,7 @@
 			"category": "niconico＆ボーカロイド",
 			"title": "Nefilim",
 			"artist": "MokoP",
-			"bpm": null,
+			"bpm": 126,
 			"imageName": "ff3349988e3f73b5851fea7563391b243f8b0017f41dea24d76200eef77553d6.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-11-27",
@@ -240596,12 +240596,12 @@
 					"internalLevelValue": 2,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 131,
+						"hold": 10,
+						"slide": 4,
+						"touch": 8,
+						"break": 4,
+						"total": 157
 					},
 					"regions": {
 						"jp": true,
@@ -240624,12 +240624,12 @@
 					"internalLevelValue": 6,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 193,
+						"hold": 12,
+						"slide": 6,
+						"touch": 24,
+						"break": 12,
+						"total": 247
 					},
 					"regions": {
 						"jp": true,
@@ -240650,14 +240650,14 @@
 					"levelValue": 10,
 					"internalLevel": "10.5",
 					"internalLevelValue": 10.5,
-					"noteDesigner": null,
+					"noteDesigner": "サファ太",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 247,
+						"hold": 74,
+						"slide": 25,
+						"touch": 47,
+						"break": 37,
+						"total": 430
 					},
 					"regions": {
 						"jp": true,
@@ -240678,14 +240678,14 @@
 					"levelValue": 13,
 					"internalLevel": "13.2",
 					"internalLevelValue": 13.2,
-					"noteDesigner": null,
+					"noteDesigner": "Luxizhel",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 494,
+						"hold": 27,
+						"slide": 99,
+						"touch": 17,
+						"break": 83,
+						"total": 720
 					},
 					"regions": {
 						"jp": true,
@@ -240706,7 +240706,7 @@
 			"category": "niconico＆ボーカロイド",
 			"title": "Light year (feat.Sea otter club)",
 			"artist": "N",
-			"bpm": null,
+			"bpm": 172,
 			"imageName": "901524ab5b128d1d94c65d496b40d29b291dc804e24d86ec735e58d6e6b56235.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-11-27",
@@ -240723,12 +240723,12 @@
 					"internalLevelValue": 3,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 176,
+						"hold": 10,
+						"slide": 4,
+						"touch": 12,
+						"break": 4,
+						"total": 206
 					},
 					"regions": {
 						"jp": true,
@@ -240751,12 +240751,12 @@
 					"internalLevelValue": 7,
 					"noteDesigner": "-",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 296,
+						"hold": 16,
+						"slide": 6,
+						"touch": 11,
+						"break": 6,
+						"total": 335
 					},
 					"regions": {
 						"jp": true,
@@ -240777,14 +240777,14 @@
 					"levelValue": 10,
 					"internalLevel": "10.0",
 					"internalLevelValue": 10,
-					"noteDesigner": null,
+					"noteDesigner": "はっぴー",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 345,
+						"hold": 26,
+						"slide": 48,
+						"touch": 24,
+						"break": 6,
+						"total": 449
 					},
 					"regions": {
 						"jp": true,
@@ -240805,14 +240805,14 @@
 					"levelValue": 13,
 					"internalLevel": "13.2",
 					"internalLevelValue": 13.2,
-					"noteDesigner": null,
+					"noteDesigner": "けんけん法師",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 376,
+						"hold": 80,
+						"slide": 80,
+						"touch": 84,
+						"break": 31,
+						"total": 651
 					},
 					"regions": {
 						"jp": true,
@@ -240932,7 +240932,7 @@
 					"levelValue": 14,
 					"internalLevel": "14.3",
 					"internalLevelValue": 14.3,
-					"noteDesigner": null,
+					"noteDesigner": "はっぴー",
 					"noteCounts": {
 						"tap": null,
 						"hold": null,
@@ -241271,5 +241271,5 @@
 			"name": "中国版 (舞萌DX)"
 		}
 	],
-	"updateTime": "2026-11-27T01:18:30.397Z"
+	"updateTime": "2026-11-30T12:40:55.397Z"
 }
