@@ -1834,6 +1834,137 @@
 			]
 		},
 		{
+			"songId": "好き！雪！本気マジック",
+			"category": "niconico＆ボーカロイド",
+			"title": "好き！雪！本気マジック",
+			"artist": "Mitchie M",
+			"bpm": 167,
+			"imageName": "ae4c9cec39f45186da46ce510f5b715a5dc75a512cd5a236316a41987d045e0d.png",
+			"version": "MiLK",
+			"releaseDate": "2018-01-09",
+			"isNew": false,
+			"isLocked": false,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "std",
+					"difficulty": "basic",
+					"level": "4",
+					"levelValue": 4,
+					"internalLevel": null,
+					"internalLevelValue": 4,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 186,
+						"hold": 8,
+						"slide": 9,
+						"touch": null,
+						"break": 2,
+						"total": 205
+					},
+					"regions": {
+						"jp": false,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MiLK"
+				},
+				{
+					"type": "std",
+					"difficulty": "advanced",
+					"level": "8",
+					"levelValue": 8,
+					"internalLevel": "8.0",
+					"internalLevelValue": 8,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 349,
+						"hold": 21,
+						"slide": 21,
+						"touch": null,
+						"break": 4,
+						"total": 395
+					},
+					"regions": {
+						"jp": false,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MiLK"
+				},
+				{
+					"type": "std",
+					"difficulty": "expert",
+					"level": "11",
+					"levelValue": 11,
+					"internalLevel": "11.0",
+					"internalLevelValue": 11,
+					"noteDesigner": "はっぴー",
+					"noteCounts": {
+						"tap": 416,
+						"hold": 65,
+						"slide": 31,
+						"touch": null,
+						"break": 12,
+						"total": 524
+					},
+					"regions": {
+						"jp": false,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MiLK"
+				},
+				{
+					"type": "std",
+					"difficulty": "master",
+					"level": "12",
+					"levelValue": 12,
+					"internalLevel": "12.5",
+					"internalLevelValue": 12.5,
+					"noteDesigner": "はっぴー",
+					"noteCounts": {
+						"tap": 494,
+						"hold": 53,
+						"slide": 122,
+						"touch": null,
+						"break": 17,
+						"total": 686
+					},
+					"regions": {
+						"jp": false,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MiLK"
+				}
+			]
+		},
+		{
 			"songId": "This game",
 			"category": "POPS＆アニメ",
 			"title": "This game",
@@ -2085,6 +2216,147 @@
 						"intl": false,
 						"usa": false,
 						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MiLK"
+				}
+			]
+		},
+		{
+			"songId": "共感覚おばけ",
+			"category": "niconico＆ボーカロイド",
+			"title": "共感覚おばけ",
+			"artist": "ササノマリイ",
+			"bpm": 184,
+			"imageName": "49ffda9ef4f5c2806159c015aee2fcba24fbcce9df9aad14e81f0e4fe406438c.png",
+			"version": "MiLK",
+			"releaseDate": "2018-03-06",
+			"isNew": false,
+			"isLocked": false,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "std",
+					"difficulty": "basic",
+					"level": "5",
+					"levelValue": 5,
+					"internalLevel": null,
+					"internalLevelValue": 5,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 189,
+						"hold": 8,
+						"slide": 12,
+						"touch": null,
+						"break": 3,
+						"total": 212
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MiLK"
+				},
+				{
+					"type": "std",
+					"difficulty": "advanced",
+					"level": "7+",
+					"levelValue": 7.6,
+					"internalLevel": "7.9",
+					"internalLevelValue": 7.9,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 214,
+						"hold": 27,
+						"slide": 22,
+						"touch": null,
+						"break": 11,
+						"total": 274
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"level": "7",
+							"internalLevel": "7.2",
+							"levelValue": 7,
+							"internalLevelValue": 7.2
+						},
+						"usa": {
+							"level": "7",
+							"internalLevel": "7.2",
+							"levelValue": 7,
+							"internalLevelValue": 7.2
+						}
+					},
+					"isSpecial": false,
+					"version": "MiLK"
+				},
+				{
+					"type": "std",
+					"difficulty": "expert",
+					"level": "10+",
+					"levelValue": 10.6,
+					"internalLevel": "10.9",
+					"internalLevelValue": 10.9,
+					"noteDesigner": "某S氏",
+					"noteCounts": {
+						"tap": 352,
+						"hold": 30,
+						"slide": 47,
+						"touch": null,
+						"break": 14,
+						"total": 443
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MiLK"
+				},
+				{
+					"type": "std",
+					"difficulty": "master",
+					"level": "13",
+					"levelValue": 13,
+					"internalLevel": "13.2",
+					"internalLevelValue": 13.2,
+					"noteDesigner": "ロシェ@ペンギン",
+					"noteCounts": {
+						"tap": 462,
+						"hold": 51,
+						"slide": 154,
+						"touch": null,
+						"break": 15,
+						"total": 682
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
 					},
 					"regionOverrides": {
 						"intl": {},
@@ -4701,6 +4973,153 @@
 			]
 		},
 		{
+			"songId": "劣等上等",
+			"category": "niconico＆ボーカロイド",
+			"title": "劣等上等",
+			"artist": "Giga / Vivid BAD SQUAD × 鏡音リン・レン「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
+			"bpm": 160,
+			"imageName": "c1da5d720824e512e753c3455d794bd6c6a5723c46685af24358f4a5c23985c3.png",
+			"version": "Splash",
+			"releaseDate": "2021-01-21",
+			"isNew": false,
+			"isLocked": false,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "4",
+					"levelValue": 4,
+					"internalLevel": null,
+					"internalLevelValue": 4,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 78,
+						"hold": 9,
+						"slide": 4,
+						"touch": 4,
+						"break": 6,
+						"total": 101
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": true,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"version": "FESTiVAL"
+						},
+						"usa": {
+							"version": "FESTiVAL"
+						}
+					},
+					"isSpecial": false,
+					"version": "Splash"
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "6",
+					"levelValue": 6,
+					"internalLevel": null,
+					"internalLevelValue": 6,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 134,
+						"hold": 10,
+						"slide": 8,
+						"touch": 33,
+						"break": 4,
+						"total": 189
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": true,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"version": "FESTiVAL"
+						},
+						"usa": {
+							"version": "FESTiVAL"
+						}
+					},
+					"isSpecial": false,
+					"version": "Splash"
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "10",
+					"levelValue": 10,
+					"internalLevel": "10.0",
+					"internalLevelValue": 10,
+					"noteDesigner": "華火職人",
+					"noteCounts": {
+						"tap": 222,
+						"hold": 28,
+						"slide": 37,
+						"touch": 68,
+						"break": 14,
+						"total": 369
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": true,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"version": "FESTiVAL"
+						},
+						"usa": {
+							"version": "FESTiVAL"
+						}
+					},
+					"isSpecial": false,
+					"version": "Splash"
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "13",
+					"levelValue": 13,
+					"internalLevel": "13.2",
+					"internalLevelValue": 13.2,
+					"noteDesigner": "サファ太",
+					"noteCounts": {
+						"tap": 368,
+						"hold": 21,
+						"slide": 88,
+						"touch": 35,
+						"break": 36,
+						"total": 548
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": true,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"version": "FESTiVAL"
+						},
+						"usa": {
+							"version": "FESTiVAL"
+						}
+					},
+					"isSpecial": false,
+					"version": "Splash"
+				}
+			]
+		},
+		{
 			"songId": "Pretender",
 			"category": "POPS＆アニメ",
 			"title": "Pretender",
@@ -4825,6 +5244,153 @@
 					"regionOverrides": {
 						"intl": {},
 						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "Splash"
+				}
+			]
+		},
+		{
+			"songId": "自傷無色",
+			"category": "niconico＆ボーカロイド",
+			"title": "自傷無色",
+			"artist": "ササノマリイ / 25時、ナイトコードで。 × 初音ミク「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
+			"bpm": 120,
+			"imageName": "18fc104ded10a74e66a5be3ba19d2c3810cf9c585cc65eead42aa46bbd467ec8.png",
+			"version": "Splash",
+			"releaseDate": "2021-01-21",
+			"isNew": false,
+			"isLocked": false,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "2",
+					"levelValue": 2,
+					"internalLevel": null,
+					"internalLevelValue": 2,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 68,
+						"hold": 4,
+						"slide": 2,
+						"touch": 15,
+						"break": 2,
+						"total": 91
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"version": "FESTiVAL"
+						},
+						"usa": {
+							"version": "FESTiVAL"
+						}
+					},
+					"isSpecial": false,
+					"version": "Splash"
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "5",
+					"levelValue": 5,
+					"internalLevel": null,
+					"internalLevelValue": 5,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 140,
+						"hold": 10,
+						"slide": 9,
+						"touch": 13,
+						"break": 5,
+						"total": 177
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"version": "FESTiVAL"
+						},
+						"usa": {
+							"version": "FESTiVAL"
+						}
+					},
+					"isSpecial": false,
+					"version": "Splash"
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "9",
+					"levelValue": 9,
+					"internalLevel": "9.0",
+					"internalLevelValue": 9,
+					"noteDesigner": "Jack",
+					"noteCounts": {
+						"tap": 101,
+						"hold": 58,
+						"slide": 18,
+						"touch": 30,
+						"break": 3,
+						"total": 210
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"version": "FESTiVAL"
+						},
+						"usa": {
+							"version": "FESTiVAL"
+						}
+					},
+					"isSpecial": false,
+					"version": "Splash"
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "12+",
+					"levelValue": 12.6,
+					"internalLevel": "12.8",
+					"internalLevelValue": 12.8,
+					"noteDesigner": "はっぴー",
+					"noteCounts": {
+						"tap": 289,
+						"hold": 23,
+						"slide": 85,
+						"touch": 28,
+						"break": 7,
+						"total": 432
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {
+							"version": "FESTiVAL"
+						},
+						"usa": {
+							"version": "FESTiVAL"
+						}
 					},
 					"isSpecial": false,
 					"version": "Splash"
@@ -5854,6 +6420,137 @@
 						"intl": false,
 						"usa": false,
 						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "Splash PLUS"
+				}
+			]
+		},
+		{
+			"songId": "ディカディズム",
+			"category": "niconico＆ボーカロイド",
+			"title": "ディカディズム",
+			"artist": "ぬゆり",
+			"bpm": 124,
+			"imageName": "ad693a119f1d3f67f628120212fe856c80c5c9df9f7f7227f286199b71966214.png",
+			"version": "Splash PLUS",
+			"releaseDate": "2021-08-05",
+			"isNew": false,
+			"isLocked": false,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "2",
+					"levelValue": 2,
+					"internalLevel": null,
+					"internalLevelValue": 2,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 115,
+						"hold": 9,
+						"slide": 6,
+						"touch": 8,
+						"break": 1,
+						"total": 139
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "Splash PLUS"
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "7",
+					"levelValue": 7,
+					"internalLevel": "7.0",
+					"internalLevelValue": 7,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 230,
+						"hold": 18,
+						"slide": 11,
+						"touch": 21,
+						"break": 6,
+						"total": 286
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "Splash PLUS"
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "9+",
+					"levelValue": 9.6,
+					"internalLevel": "9.8",
+					"internalLevelValue": 9.8,
+					"noteDesigner": "はっぴー",
+					"noteCounts": {
+						"tap": 423,
+						"hold": 77,
+						"slide": 17,
+						"touch": 14,
+						"break": 3,
+						"total": 534
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "Splash PLUS"
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "13",
+					"levelValue": 13,
+					"internalLevel": "13.2",
+					"internalLevelValue": 13.2,
+					"noteDesigner": "サファ太",
+					"noteCounts": {
+						"tap": 663,
+						"hold": 81,
+						"slide": 53,
+						"touch": 20,
+						"break": 27,
+						"total": 844
+					},
+					"regions": {
+						"jp": false,
+						"intl": true,
+						"usa": false,
+						"cn": true
 					},
 					"regionOverrides": {
 						"intl": {},
@@ -48001,8 +48698,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -48030,8 +48727,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -48059,8 +48756,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -48088,8 +48785,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -99020,137 +99717,6 @@
 			]
 		},
 		{
-			"songId": "好き！雪！本気マジック",
-			"category": "niconico＆ボーカロイド",
-			"title": "好き！雪！本気マジック",
-			"artist": "Mitchie M",
-			"bpm": 167,
-			"imageName": "ae4c9cec39f45186da46ce510f5b715a5dc75a512cd5a236316a41987d045e0d.png",
-			"version": "MiLK",
-			"releaseDate": "2018-01-09",
-			"isNew": false,
-			"isLocked": false,
-			"comment": null,
-			"sheets": [
-				{
-					"type": "std",
-					"difficulty": "basic",
-					"level": "4",
-					"levelValue": 4,
-					"internalLevel": null,
-					"internalLevelValue": 4,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 186,
-						"hold": 8,
-						"slide": 9,
-						"touch": null,
-						"break": 2,
-						"total": 205
-					},
-					"regions": {
-						"jp": true,
-						"intl": false,
-						"usa": false,
-						"cn": false
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "MiLK"
-				},
-				{
-					"type": "std",
-					"difficulty": "advanced",
-					"level": "8",
-					"levelValue": 8,
-					"internalLevel": "8.0",
-					"internalLevelValue": 8,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 349,
-						"hold": 21,
-						"slide": 21,
-						"touch": null,
-						"break": 4,
-						"total": 395
-					},
-					"regions": {
-						"jp": true,
-						"intl": false,
-						"usa": false,
-						"cn": false
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "MiLK"
-				},
-				{
-					"type": "std",
-					"difficulty": "expert",
-					"level": "11",
-					"levelValue": 11,
-					"internalLevel": "11.0",
-					"internalLevelValue": 11,
-					"noteDesigner": "はっぴー",
-					"noteCounts": {
-						"tap": 416,
-						"hold": 65,
-						"slide": 31,
-						"touch": null,
-						"break": 12,
-						"total": 524
-					},
-					"regions": {
-						"jp": true,
-						"intl": false,
-						"usa": false,
-						"cn": false
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "MiLK"
-				},
-				{
-					"type": "std",
-					"difficulty": "master",
-					"level": "12",
-					"levelValue": 12,
-					"internalLevel": "12.5",
-					"internalLevelValue": 12.5,
-					"noteDesigner": "はっぴー",
-					"noteCounts": {
-						"tap": 494,
-						"hold": 53,
-						"slide": 122,
-						"touch": null,
-						"break": 17,
-						"total": 686
-					},
-					"regions": {
-						"jp": true,
-						"intl": false,
-						"usa": false,
-						"cn": false
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "MiLK"
-				}
-			]
-		},
-		{
 			"songId": "スターナイトスノウ",
 			"category": "niconico＆ボーカロイド",
 			"title": "スターナイトスノウ",
@@ -100529,147 +101095,6 @@
 						"jp": true,
 						"intl": true,
 						"usa": true,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "MiLK"
-				}
-			]
-		},
-		{
-			"songId": "共感覚おばけ",
-			"category": "niconico＆ボーカロイド",
-			"title": "共感覚おばけ",
-			"artist": "ササノマリイ",
-			"bpm": 184,
-			"imageName": "49ffda9ef4f5c2806159c015aee2fcba24fbcce9df9aad14e81f0e4fe406438c.png",
-			"version": "MiLK",
-			"releaseDate": "2018-03-06",
-			"isNew": false,
-			"isLocked": false,
-			"comment": null,
-			"sheets": [
-				{
-					"type": "std",
-					"difficulty": "basic",
-					"level": "5",
-					"levelValue": 5,
-					"internalLevel": null,
-					"internalLevelValue": 5,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 189,
-						"hold": 8,
-						"slide": 12,
-						"touch": null,
-						"break": 3,
-						"total": 212
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "MiLK"
-				},
-				{
-					"type": "std",
-					"difficulty": "advanced",
-					"level": "7+",
-					"levelValue": 7.6,
-					"internalLevel": "7.9",
-					"internalLevelValue": 7.9,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 214,
-						"hold": 27,
-						"slide": 22,
-						"touch": null,
-						"break": 11,
-						"total": 274
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"level": "7",
-							"internalLevel": "7.2",
-							"levelValue": 7,
-							"internalLevelValue": 7.2
-						},
-						"usa": {
-							"level": "7",
-							"internalLevel": "7.2",
-							"levelValue": 7,
-							"internalLevelValue": 7.2
-						}
-					},
-					"isSpecial": false,
-					"version": "MiLK"
-				},
-				{
-					"type": "std",
-					"difficulty": "expert",
-					"level": "10+",
-					"levelValue": 10.6,
-					"internalLevel": "10.9",
-					"internalLevelValue": 10.9,
-					"noteDesigner": "某S氏",
-					"noteCounts": {
-						"tap": 352,
-						"hold": 30,
-						"slide": 47,
-						"touch": null,
-						"break": 14,
-						"total": 443
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "MiLK"
-				},
-				{
-					"type": "std",
-					"difficulty": "master",
-					"level": "13",
-					"levelValue": 13,
-					"internalLevel": "13.2",
-					"internalLevelValue": 13.2,
-					"noteDesigner": "ロシェ@ペンギン",
-					"noteCounts": {
-						"tap": 462,
-						"hold": 51,
-						"slide": 154,
-						"touch": null,
-						"break": 15,
-						"total": 682
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
 						"cn": true
 					},
 					"regionOverrides": {
@@ -140266,153 +140691,6 @@
 			]
 		},
 		{
-			"songId": "劣等上等",
-			"category": "niconico＆ボーカロイド",
-			"title": "劣等上等",
-			"artist": "Giga / Vivid BAD SQUAD × 鏡音リン・レン「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-			"bpm": 160,
-			"imageName": "c1da5d720824e512e753c3455d794bd6c6a5723c46685af24358f4a5c23985c3.png",
-			"version": "Splash",
-			"releaseDate": "2021-01-21",
-			"isNew": false,
-			"isLocked": false,
-			"comment": null,
-			"sheets": [
-				{
-					"type": "dx",
-					"difficulty": "basic",
-					"level": "4",
-					"levelValue": 4,
-					"internalLevel": null,
-					"internalLevelValue": 4,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 78,
-						"hold": 9,
-						"slide": 4,
-						"touch": 4,
-						"break": 6,
-						"total": 101
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": true,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"version": "FESTiVAL"
-						},
-						"usa": {
-							"version": "FESTiVAL"
-						}
-					},
-					"isSpecial": false,
-					"version": "Splash"
-				},
-				{
-					"type": "dx",
-					"difficulty": "advanced",
-					"level": "6",
-					"levelValue": 6,
-					"internalLevel": null,
-					"internalLevelValue": 6,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 134,
-						"hold": 10,
-						"slide": 8,
-						"touch": 33,
-						"break": 4,
-						"total": 189
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": true,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"version": "FESTiVAL"
-						},
-						"usa": {
-							"version": "FESTiVAL"
-						}
-					},
-					"isSpecial": false,
-					"version": "Splash"
-				},
-				{
-					"type": "dx",
-					"difficulty": "expert",
-					"level": "10",
-					"levelValue": 10,
-					"internalLevel": "10.0",
-					"internalLevelValue": 10,
-					"noteDesigner": "華火職人",
-					"noteCounts": {
-						"tap": 222,
-						"hold": 28,
-						"slide": 37,
-						"touch": 68,
-						"break": 14,
-						"total": 369
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": true,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"version": "FESTiVAL"
-						},
-						"usa": {
-							"version": "FESTiVAL"
-						}
-					},
-					"isSpecial": false,
-					"version": "Splash"
-				},
-				{
-					"type": "dx",
-					"difficulty": "master",
-					"level": "13",
-					"levelValue": 13,
-					"internalLevel": "13.2",
-					"internalLevelValue": 13.2,
-					"noteDesigner": "サファ太",
-					"noteCounts": {
-						"tap": 368,
-						"hold": 21,
-						"slide": 88,
-						"touch": 35,
-						"break": 36,
-						"total": 548
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": true,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"version": "FESTiVAL"
-						},
-						"usa": {
-							"version": "FESTiVAL"
-						}
-					},
-					"isSpecial": false,
-					"version": "Splash"
-				}
-			]
-		},
-		{
 			"songId": "アスノヨゾラ哨戒班",
 			"category": "niconico＆ボーカロイド",
 			"title": "アスノヨゾラ哨戒班",
@@ -140537,153 +140815,6 @@
 					"regionOverrides": {
 						"intl": {},
 						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "Splash"
-				}
-			]
-		},
-		{
-			"songId": "自傷無色",
-			"category": "niconico＆ボーカロイド",
-			"title": "自傷無色",
-			"artist": "ササノマリイ / 25時、ナイトコードで。 × 初音ミク「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-			"bpm": 120,
-			"imageName": "18fc104ded10a74e66a5be3ba19d2c3810cf9c585cc65eead42aa46bbd467ec8.png",
-			"version": "Splash",
-			"releaseDate": "2021-01-21",
-			"isNew": false,
-			"isLocked": false,
-			"comment": null,
-			"sheets": [
-				{
-					"type": "dx",
-					"difficulty": "basic",
-					"level": "2",
-					"levelValue": 2,
-					"internalLevel": null,
-					"internalLevelValue": 2,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 68,
-						"hold": 4,
-						"slide": 2,
-						"touch": 15,
-						"break": 2,
-						"total": 91
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"version": "FESTiVAL"
-						},
-						"usa": {
-							"version": "FESTiVAL"
-						}
-					},
-					"isSpecial": false,
-					"version": "Splash"
-				},
-				{
-					"type": "dx",
-					"difficulty": "advanced",
-					"level": "5",
-					"levelValue": 5,
-					"internalLevel": null,
-					"internalLevelValue": 5,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 140,
-						"hold": 10,
-						"slide": 9,
-						"touch": 13,
-						"break": 5,
-						"total": 177
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"version": "FESTiVAL"
-						},
-						"usa": {
-							"version": "FESTiVAL"
-						}
-					},
-					"isSpecial": false,
-					"version": "Splash"
-				},
-				{
-					"type": "dx",
-					"difficulty": "expert",
-					"level": "9",
-					"levelValue": 9,
-					"internalLevel": "9.0",
-					"internalLevelValue": 9,
-					"noteDesigner": "Jack",
-					"noteCounts": {
-						"tap": 101,
-						"hold": 58,
-						"slide": 18,
-						"touch": 30,
-						"break": 3,
-						"total": 210
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"version": "FESTiVAL"
-						},
-						"usa": {
-							"version": "FESTiVAL"
-						}
-					},
-					"isSpecial": false,
-					"version": "Splash"
-				},
-				{
-					"type": "dx",
-					"difficulty": "master",
-					"level": "12+",
-					"levelValue": 12.6,
-					"internalLevel": "12.8",
-					"internalLevelValue": 12.8,
-					"noteDesigner": "はっぴー",
-					"noteCounts": {
-						"tap": 289,
-						"hold": 23,
-						"slide": 85,
-						"touch": 28,
-						"break": 7,
-						"total": 432
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {
-							"version": "FESTiVAL"
-						},
-						"usa": {
-							"version": "FESTiVAL"
-						}
 					},
 					"isSpecial": false,
 					"version": "Splash"
@@ -149080,137 +149211,6 @@
 						"jp": true,
 						"intl": true,
 						"usa": true,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "Splash PLUS"
-				}
-			]
-		},
-		{
-			"songId": "ディカディズム",
-			"category": "niconico＆ボーカロイド",
-			"title": "ディカディズム",
-			"artist": "ぬゆり",
-			"bpm": 124,
-			"imageName": "ad693a119f1d3f67f628120212fe856c80c5c9df9f7f7227f286199b71966214.png",
-			"version": "Splash PLUS",
-			"releaseDate": "2021-08-05",
-			"isNew": false,
-			"isLocked": false,
-			"comment": null,
-			"sheets": [
-				{
-					"type": "dx",
-					"difficulty": "basic",
-					"level": "2",
-					"levelValue": 2,
-					"internalLevel": null,
-					"internalLevelValue": 2,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 115,
-						"hold": 9,
-						"slide": 6,
-						"touch": 8,
-						"break": 1,
-						"total": 139
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "Splash PLUS"
-				},
-				{
-					"type": "dx",
-					"difficulty": "advanced",
-					"level": "7",
-					"levelValue": 7,
-					"internalLevel": "7.0",
-					"internalLevelValue": 7,
-					"noteDesigner": "-",
-					"noteCounts": {
-						"tap": 230,
-						"hold": 18,
-						"slide": 11,
-						"touch": 21,
-						"break": 6,
-						"total": 286
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "Splash PLUS"
-				},
-				{
-					"type": "dx",
-					"difficulty": "expert",
-					"level": "9+",
-					"levelValue": 9.6,
-					"internalLevel": "9.8",
-					"internalLevelValue": 9.8,
-					"noteDesigner": "はっぴー",
-					"noteCounts": {
-						"tap": 423,
-						"hold": 77,
-						"slide": 17,
-						"touch": 14,
-						"break": 3,
-						"total": 534
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
-						"cn": true
-					},
-					"regionOverrides": {
-						"intl": {},
-						"usa": {}
-					},
-					"isSpecial": false,
-					"version": "Splash PLUS"
-				},
-				{
-					"type": "dx",
-					"difficulty": "master",
-					"level": "13",
-					"levelValue": 13,
-					"internalLevel": "13.2",
-					"internalLevelValue": 13.2,
-					"noteDesigner": "サファ太",
-					"noteCounts": {
-						"tap": 663,
-						"hold": 81,
-						"slide": 53,
-						"touch": 20,
-						"break": 27,
-						"total": 844
-					},
-					"regions": {
-						"jp": true,
-						"intl": true,
-						"usa": false,
 						"cn": true
 					},
 					"regionOverrides": {
@@ -244238,8 +244238,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244267,8 +244267,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244296,8 +244296,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244325,8 +244325,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244369,8 +244369,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244412,8 +244412,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -249449,7 +249449,7 @@
 			"version": "MAGiCAL",
 			"releaseDate": "2026-10-02",
 			"isNew": false,
-			"isLocked": true,
+			"isLocked": false,
 			"comment": null,
 			"sheets": [
 				{
@@ -249580,7 +249580,7 @@
 			"version": "MAGiCAL",
 			"releaseDate": "2026-10-02",
 			"isNew": false,
-			"isLocked": true,
+			"isLocked": false,
 			"comment": null,
 			"sheets": [
 				{
@@ -251427,12 +251427,12 @@
 					"internalLevelValue": 14.3,
 					"noteDesigner": "はっぴー",
 					"noteCounts": {
-						"tap": null,
-						"hold": null,
-						"slide": null,
-						"touch": null,
-						"break": null,
-						"total": null
+						"tap": 789,
+						"hold": 45,
+						"slide": 118,
+						"touch": 83,
+						"break": 58,
+						"total": 1093
 					},
 					"regions": {
 						"jp": true,
@@ -251544,7 +251544,7 @@
 			"imageName": "3c62496c37ca8b894bdf28fab15ce2bc3e3df0bbfa96b2b4da80d4fff92491b8.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-12-04",
-			"isNew": true,
+			"isNew": false,
 			"isLocked": false,
 			"comment": null,
 			"sheets": [
@@ -251675,7 +251675,7 @@
 			"imageName": "989924d47d9f6e934fa89f76a4836ca66e2251c0220d39509184bdbebd69f07f.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-12-04",
-			"isNew": true,
+			"isNew": false,
 			"isLocked": false,
 			"comment": null,
 			"sheets": [
@@ -251806,7 +251806,7 @@
 			"imageName": "c94424e824eb1c571b6d7c401bf0d2ec6f6130bd31b2931c0529aaa0db196422.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-12-04",
-			"isNew": true,
+			"isNew": false,
 			"isLocked": false,
 			"comment": null,
 			"sheets": [
@@ -251937,7 +251937,7 @@
 			"imageName": "3a7771156b1722af35be03d8be87d6b019186dda9de020bd8944c8282851df22.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-12-04",
-			"isNew": true,
+			"isNew": false,
 			"isLocked": false,
 			"comment": null,
 			"sheets": [
@@ -252043,6 +252043,530 @@
 						"touch": 55,
 						"break": 44,
 						"total": 705
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				}
+			]
+		},
+		{
+			"songId": "メッちゅう殴打",
+			"category": "オンゲキ＆CHUNITHM",
+			"title": "メッちゅう殴打",
+			"artist": "STEAKA feat.山田じぇみ子",
+			"bpm": 178,
+			"imageName": "92fddc2979a4b08c4219105e451f41a019c594f91f26a3c33a5ba50209313106.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-10",
+			"isNew": true,
+			"isLocked": false,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "3",
+					"levelValue": 3,
+					"internalLevel": null,
+					"internalLevelValue": 3,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 154,
+						"hold": 8,
+						"slide": 8,
+						"touch": 14,
+						"break": 6,
+						"total": 190
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "6",
+					"levelValue": 6,
+					"internalLevel": null,
+					"internalLevelValue": 6,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 276,
+						"hold": 12,
+						"slide": 10,
+						"touch": 24,
+						"break": 4,
+						"total": 326
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "11",
+					"levelValue": 11,
+					"internalLevel": "11.0",
+					"internalLevelValue": 11,
+					"noteDesigner": "サファ太",
+					"noteCounts": {
+						"tap": 397,
+						"hold": 70,
+						"slide": 36,
+						"touch": 14,
+						"break": 65,
+						"total": 582
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "13+",
+					"levelValue": 13.6,
+					"internalLevel": "13.7",
+					"internalLevelValue": 13.7,
+					"noteDesigner": "アマリリス",
+					"noteCounts": {
+						"tap": 743,
+						"hold": 62,
+						"slide": 70,
+						"touch": 36,
+						"break": 68,
+						"total": 979
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				}
+			]
+		},
+		{
+			"songId": "Elusive Enforcer",
+			"category": "オンゲキ＆CHUNITHM",
+			"title": "Elusive Enforcer",
+			"artist": "K-forest vs. Reku Mochizuki",
+			"bpm": 185,
+			"imageName": "423e04e239e7fa710dc2c8b1c9f7db5c408c1da560e074156ce2802cd4a39d93.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-10",
+			"isNew": true,
+			"isLocked": true,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "4",
+					"levelValue": 4,
+					"internalLevel": null,
+					"internalLevelValue": 4,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 192,
+						"hold": 19,
+						"slide": 4,
+						"touch": 11,
+						"break": 4,
+						"total": 230
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "8",
+					"levelValue": 8,
+					"internalLevel": "8.0",
+					"internalLevelValue": 8,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 345,
+						"hold": 16,
+						"slide": 8,
+						"touch": 24,
+						"break": 6,
+						"total": 399
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "11+",
+					"levelValue": 11.6,
+					"internalLevel": "11.8",
+					"internalLevelValue": 11.8,
+					"noteDesigner": "サファ太",
+					"noteCounts": {
+						"tap": 393,
+						"hold": 50,
+						"slide": 43,
+						"touch": 22,
+						"break": 39,
+						"total": 547
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "13+",
+					"levelValue": 13.6,
+					"internalLevel": "13.9",
+					"internalLevelValue": 13.9,
+					"noteDesigner": "Jack",
+					"noteCounts": {
+						"tap": 631,
+						"hold": 82,
+						"slide": 126,
+						"touch": 93,
+						"break": 67,
+						"total": 999
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				}
+			]
+		},
+		{
+			"songId": "うたかたのせかいで",
+			"category": "オンゲキ＆CHUNITHM",
+			"title": "うたかたのせかいで",
+			"artist": "DJ Raisei vs. Setca. feat.nayuta",
+			"bpm": 216,
+			"imageName": "00fd52899999dae0f43d1ee90d76fd17e4b35186bb7c3ba2cf4337bf71696e5a.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-10",
+			"isNew": true,
+			"isLocked": true,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "5",
+					"levelValue": 5,
+					"internalLevel": null,
+					"internalLevelValue": 5,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": null
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "8+",
+					"levelValue": 8.6,
+					"internalLevel": "8.8",
+					"internalLevelValue": 8.8,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 405,
+						"hold": 17,
+						"slide": 17,
+						"touch": 27,
+						"break": 4,
+						"total": 470
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "12",
+					"levelValue": 12,
+					"internalLevel": "12.4",
+					"internalLevelValue": 12.4,
+					"noteDesigner": "けんけん法師",
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": null
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "14",
+					"levelValue": 14,
+					"internalLevel": "14.1",
+					"internalLevelValue": 14.1,
+					"noteDesigner": "発光ビーバー",
+					"noteCounts": {
+						"tap": 595,
+						"hold": 60,
+						"slide": 125,
+						"touch": 98,
+						"break": 61,
+						"total": 939
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				}
+			]
+		},
+		{
+			"songId": "ガチ恋ラビリンス",
+			"category": "オンゲキ＆CHUNITHM",
+			"title": "ガチ恋ラビリンス",
+			"artist": "森羅万象",
+			"bpm": 213,
+			"imageName": "e267eb44c5fc9df0aa0c0fa644688839ae6fedd01e80485879ce8b3033eea8f3.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-10",
+			"isNew": true,
+			"isLocked": true,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "4",
+					"levelValue": 4,
+					"internalLevel": null,
+					"internalLevelValue": 4,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": null
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "7",
+					"levelValue": 7,
+					"internalLevel": "7.5",
+					"internalLevelValue": 7.5,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": null
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "11+",
+					"levelValue": 11.6,
+					"internalLevel": "11.9",
+					"internalLevelValue": 11.9,
+					"noteDesigner": "サファ太",
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": null
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "13+",
+					"levelValue": 13.6,
+					"internalLevel": "13.8",
+					"internalLevelValue": 13.8,
+					"noteDesigner": "けんけん法師",
+					"noteCounts": {
+						"tap": 576,
+						"hold": 53,
+						"slide": 122,
+						"touch": 63,
+						"break": 91,
+						"total": 905
 					},
 					"regions": {
 						"jp": true,
@@ -252291,5 +252815,5 @@
 			"name": "中国版 (舞萌DX)"
 		}
 	],
-	"updateTime": "2026-12-04T13:15:27.784Z"
+	"updateTime": "2026-12-11T13:29:30.458Z"
 }
