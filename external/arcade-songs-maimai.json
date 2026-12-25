@@ -5003,8 +5003,8 @@
 					},
 					"regions": {
 						"jp": false,
-						"intl": true,
-						"usa": true,
+						"intl": false,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -5036,8 +5036,8 @@
 					},
 					"regions": {
 						"jp": false,
-						"intl": true,
-						"usa": true,
+						"intl": false,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -5069,8 +5069,8 @@
 					},
 					"regions": {
 						"jp": false,
-						"intl": true,
-						"usa": true,
+						"intl": false,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -5102,8 +5102,8 @@
 					},
 					"regions": {
 						"jp": false,
-						"intl": true,
-						"usa": true,
+						"intl": false,
+						"usa": false,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -5281,7 +5281,7 @@
 					},
 					"regions": {
 						"jp": false,
-						"intl": true,
+						"intl": false,
 						"usa": false,
 						"cn": false
 					},
@@ -5314,7 +5314,7 @@
 					},
 					"regions": {
 						"jp": false,
-						"intl": true,
+						"intl": false,
 						"usa": false,
 						"cn": false
 					},
@@ -5347,7 +5347,7 @@
 					},
 					"regions": {
 						"jp": false,
-						"intl": true,
+						"intl": false,
 						"usa": false,
 						"cn": false
 					},
@@ -5380,7 +5380,7 @@
 					},
 					"regions": {
 						"jp": false,
-						"intl": true,
+						"intl": false,
 						"usa": false,
 						"cn": false
 					},
@@ -244455,8 +244455,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244484,8 +244484,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244513,8 +244513,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244542,8 +244542,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244586,8 +244586,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244615,8 +244615,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244644,8 +244644,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244673,8 +244673,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244717,8 +244717,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244746,8 +244746,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244775,8 +244775,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244804,8 +244804,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244848,8 +244848,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244877,8 +244877,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244906,8 +244906,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -244935,8 +244935,8 @@
 					},
 					"regions": {
 						"jp": true,
-						"intl": false,
-						"usa": false,
+						"intl": true,
+						"usa": true,
 						"cn": false
 					},
 					"regionOverrides": {
@@ -252068,7 +252068,7 @@
 			"imageName": "92fddc2979a4b08c4219105e451f41a019c594f91f26a3c33a5ba50209313106.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-12-10",
-			"isNew": true,
+			"isNew": false,
 			"isLocked": false,
 			"comment": null,
 			"sheets": [
@@ -252199,7 +252199,7 @@
 			"imageName": "423e04e239e7fa710dc2c8b1c9f7db5c408c1da560e074156ce2802cd4a39d93.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-12-10",
-			"isNew": true,
+			"isNew": false,
 			"isLocked": true,
 			"comment": null,
 			"sheets": [
@@ -252330,7 +252330,7 @@
 			"imageName": "00fd52899999dae0f43d1ee90d76fd17e4b35186bb7c3ba2cf4337bf71696e5a.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-12-10",
-			"isNew": true,
+			"isNew": false,
 			"isLocked": true,
 			"comment": null,
 			"sheets": [
@@ -252461,7 +252461,7 @@
 			"imageName": "e267eb44c5fc9df0aa0c0fa644688839ae6fedd01e80485879ce8b3033eea8f3.png",
 			"version": "MAGiCAL",
 			"releaseDate": "2026-12-10",
-			"isNew": true,
+			"isNew": false,
 			"isLocked": true,
 			"comment": null,
 			"sheets": [
@@ -252580,6 +252580,506 @@
 					},
 					"isSpecial": false,
 					"version": "MAGiCAL"
+				}
+			]
+		},
+		{
+			"songId": "Lunatic Vibes (Reku Mochizuki Remix)",
+			"category": "maimai",
+			"title": "Lunatic Vibes (Reku Mochizuki Remix)",
+			"artist": "K-forest remixed by Reku Mochizuki",
+			"bpm": 205,
+			"imageName": "5307fc8f5ba1d954df38ec36789188e4084a3699b036cb434c4c54dc3220c935.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-10",
+			"isNew": false,
+			"isLocked": true,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "4",
+					"levelValue": 4,
+					"internalLevel": null,
+					"internalLevelValue": 4,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 195,
+						"hold": 12,
+						"slide": 8,
+						"touch": 12,
+						"break": 5,
+						"total": 232
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "8",
+					"levelValue": 8,
+					"internalLevel": null,
+					"internalLevelValue": 8,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 292,
+						"hold": 18,
+						"slide": 10,
+						"touch": 13,
+						"break": 6,
+						"total": 339
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "12",
+					"levelValue": 12,
+					"internalLevel": "12.2",
+					"internalLevelValue": 12.2,
+					"noteDesigner": "Luxizhel",
+					"noteCounts": {
+						"tap": 483,
+						"hold": 62,
+						"slide": 42,
+						"touch": 16,
+						"break": 20,
+						"total": 623
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "14",
+					"levelValue": 14,
+					"internalLevel": "14.0",
+					"internalLevelValue": 14,
+					"noteDesigner": "サファ太",
+					"noteCounts": {
+						"tap": 601,
+						"hold": 49,
+						"slide": 121,
+						"touch": 59,
+						"break": 95,
+						"total": 925
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false
+				}
+			]
+		},
+		{
+			"songId": "Colorfull:Encounter (K-forest Remix)",
+			"category": "maimai",
+			"title": "Colorfull:Encounter (K-forest Remix)",
+			"artist": "Reku Mochizuki remixed by K-forest",
+			"bpm": 185,
+			"imageName": "004184f9dbfffe69c9c3b47a649ac58dc0f88033565654c303138a7fdf3857f6.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-10",
+			"isNew": false,
+			"isLocked": true,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "4",
+					"levelValue": 4,
+					"internalLevel": null,
+					"internalLevelValue": 4,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 229,
+						"hold": 8,
+						"slide": 8,
+						"touch": 8,
+						"break": 5,
+						"total": 258
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "8",
+					"levelValue": 8,
+					"internalLevel": null,
+					"internalLevelValue": 8,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": 345,
+						"hold": 18,
+						"slide": 8,
+						"touch": 24,
+						"break": 8,
+						"total": 403
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "11+",
+					"levelValue": 11.6,
+					"internalLevel": null,
+					"internalLevelValue": 11.6,
+					"noteDesigner": "けんけん法師",
+					"noteCounts": {
+						"tap": 474,
+						"hold": 72,
+						"slide": 60,
+						"touch": 20,
+						"break": 29,
+						"total": 655
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "14",
+					"levelValue": 14,
+					"internalLevel": "14.0",
+					"internalLevelValue": 14,
+					"noteDesigner": "Luxizhel",
+					"noteCounts": {
+						"tap": 687,
+						"hold": 96,
+						"slide": 122,
+						"touch": 34,
+						"break": 29,
+						"total": 968
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false
+				}
+			]
+		},
+		{
+			"songId": "What's up? Pop!",
+			"category": "niconico＆ボーカロイド",
+			"title": "What's up? Pop!",
+			"artist": "Capchii",
+			"bpm": 190,
+			"imageName": "51607bd35b4b5e571310ce1c432e75fb7267bc0bb628296bb0c868072b6097cc.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-25",
+			"isNew": true,
+			"isLocked": false,
+			"comment": null,
+			"sheets": [
+				{
+					"type": "dx",
+					"difficulty": "basic",
+					"level": "6",
+					"levelValue": 6,
+					"internalLevel": null,
+					"internalLevelValue": 6,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": 278
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "advanced",
+					"level": "8",
+					"levelValue": 8,
+					"internalLevel": "8.5",
+					"internalLevelValue": 8.5,
+					"noteDesigner": "-",
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": 466
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "expert",
+					"level": "12",
+					"levelValue": 12,
+					"internalLevel": "12.0",
+					"internalLevelValue": 12,
+					"noteDesigner": null,
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": 680
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "master",
+					"level": "13+",
+					"levelValue": 13.6,
+					"internalLevel": "13.9",
+					"internalLevelValue": 13.9,
+					"noteDesigner": null,
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": 1042
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				},
+				{
+					"type": "dx",
+					"difficulty": "remaster",
+					"level": "14+",
+					"levelValue": 14.6,
+					"internalLevel": "14.7",
+					"internalLevelValue": 14.7,
+					"noteDesigner": null,
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": 1355
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": false,
+					"version": "MAGiCAL"
+				}
+			]
+		},
+		{
+			"songId": "[蛸]ジングルベル",
+			"category": "宴会場",
+			"title": "[蛸]ジングルベル",
+			"artist": "SEGA Sound Unit [H.]",
+			"bpm": null,
+			"imageName": "671128a0c103a5de70afc3d6a4eeb123d3afb4d79ef092de0022bba4543efd68.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-25",
+			"isNew": false,
+			"isLocked": false,
+			"comment": "シングル（でも楽しく遊べる）ヘル",
+			"sheets": [
+				{
+					"type": "utage",
+					"difficulty": "【蛸】",
+					"level": "13?",
+					"levelValue": 13,
+					"internalLevel": null,
+					"internalLevelValue": 13,
+					"noteDesigner": null,
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": null
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": true
+				}
+			]
+		},
+		{
+			"songId": "[蔵]BATTLE NO.1",
+			"category": "宴会場",
+			"title": "[蔵]BATTLE NO.1",
+			"artist": "TANO*C Sound Team",
+			"bpm": null,
+			"imageName": "a413d7183f0df7df05c23d504baf27adf67fc0f4b53620093d1ef0973f9738f9.png",
+			"version": "MAGiCAL",
+			"releaseDate": "2026-12-25",
+			"isNew": false,
+			"isLocked": false,
+			"comment": "DRAFT NO.1",
+			"sheets": [
+				{
+					"type": "utage",
+					"difficulty": "【蔵】",
+					"level": "14?",
+					"levelValue": 14,
+					"internalLevel": null,
+					"internalLevelValue": 14,
+					"noteDesigner": null,
+					"noteCounts": {
+						"tap": null,
+						"hold": null,
+						"slide": null,
+						"touch": null,
+						"break": null,
+						"total": null
+					},
+					"regions": {
+						"jp": true,
+						"intl": false,
+						"usa": false,
+						"cn": false
+					},
+					"regionOverrides": {
+						"intl": {},
+						"usa": {}
+					},
+					"isSpecial": true
 				}
 			]
 		}
@@ -252815,5 +253315,5 @@
 			"name": "中国版 (舞萌DX)"
 		}
 	],
-	"updateTime": "2026-12-19T05:36:24.418Z"
+	"updateTime": "2026-12-25T03:43:34.966Z"
 }

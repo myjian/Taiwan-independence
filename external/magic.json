@@ -1795,5 +1795,8 @@
   {"debut":27,"genre":"オンゲキ＆CHUNITHM","name":"メッちゅう殴打","dx":1,"lv":[3,6.8,11,13.7],"ico":"359a8a2c0d28bbd5"},
   {"debut":27,"genre":"オンゲキ＆CHUNITHM","name":"Elusive Enforcer","dx":1,"lv":[4,8,11.8,13.9],"ico":"308b1d82aec07df8"},
   {"debut":27,"genre":"オンゲキ＆CHUNITHM","name":"うたかたのせかいで","dx":1,"lv":[5,8.8,12.4,14.1],"ico":"0dc0527bbe7a310c"},
-  {"debut":27,"genre":"オンゲキ＆CHUNITHM","name":"ガチ恋ラビリンス","dx":1,"lv":[4,7.5,11.9,13.8],"ico":"bdcf1920bf11dd67"}
+  {"debut":27,"genre":"オンゲキ＆CHUNITHM","name":"ガチ恋ラビリンス","dx":1,"lv":[4,7.5,11.9,13.8],"ico":"bdcf1920bf11dd67"},
+  {"debut":27,"genre":"maimai","name":"Lunatic Vibes (Reku Mochizuki Remix)","dx":1,"lv":[-4,-8,12.2,14]},
+  {"debut":27,"genre":"maimai","name":"Colorfull:Encounter (K-forest Remix)","dx":1,"lv":[-4,-8,-11.6,14]},
+  {"debut":27,"genre":"niconico＆ボーカロイド","name":"What's up? Pop!","dx":1,"lv":[-6,8.5,12,13.9,14.7]}
 ]
