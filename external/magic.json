@@ -1737,10 +1737,10 @@
   {"debut":26,"genre":"niconico＆ボーカロイド","name":"シスターに懺悔を","dx":1,"lv":[3,7,10.6,13.3],"regionOverrides":{"intl":{"lv":[3,7,10.6,13.3,0]}},"ico":"a152c59b2154f085"},
   {"debut":26,"genre":"ゲーム＆バラエティ","name":"Cryogenic","dx":1,"lv":[3,6.5,11.4,13.8],"regionOverrides":{"intl":{"lv":[3,6.5,11.4,13.8,0]}},"ico":"c4ec76bb151017b2"},
   {"debut":26,"genre":"POPS＆アニメ","name":"ボックスワンターバ〜ン","dx":1,"lv":[3,7.2,10,13.8],"regionOverrides":{"intl":{"lv":[3,7.2,10,13.8,0]}},"ico":"b86ade7b7a1d8acc"},
-  {"debut":26,"genre":"maimai","name":"Story Continued","dx":1,"lv":[4,6.7,10.8,13.2],"ico":"dbbf4e81e83ee2e7"},
-  {"debut":26,"genre":"maimai","name":"SERAPHIC SYNDROME","dx":1,"lv":[6,8,12.2,14.2],"ico":"5dafa376938d9b17"},
-  {"debut":26,"genre":"maimai","name":"終幕の傀儡","dx":1,"lv":[4,8.2,12.8,14.3],"ico":"7f778957dc743693"},
-  {"debut":26,"genre":"maimai","name":"Aegisfortia","dx":1,"lv":[6,9,12.7,14.8],"ico":"774cf029bb5a3469"},
+  {"debut":26,"genre":"maimai","name":"Story Continued","dx":1,"lv":[4,6.7,10.8,13.2],"regionOverrides":{"intl":{"lv":[4,6.7,10.8,13.2,0]}},"ico":"dbbf4e81e83ee2e7"},
+  {"debut":26,"genre":"maimai","name":"SERAPHIC SYNDROME","dx":1,"lv":[6,8,12.2,14.2],"regionOverrides":{"intl":{"lv":[6,8,12.2,14.2,0]}},"ico":"5dafa376938d9b17"},
+  {"debut":26,"genre":"maimai","name":"終幕の傀儡","dx":1,"lv":[4,8.2,12.8,14.3],"regionOverrides":{"intl":{"lv":[4,8.2,12.8,14.3,0]}},"ico":"7f778957dc743693"},
+  {"debut":26,"genre":"maimai","name":"Aegisfortia","dx":1,"lv":[6,9,12.7,14.8],"regionOverrides":{"intl":{"lv":[6,9,12.7,14.8,0]}},"ico":"774cf029bb5a3469"},
   {"debut":26,"genre":"ゲーム＆バラエティ","name":"Broomstick adventure!","dx":1,"lv":[4,6.8,10.9,13.6],"ico":"8390593148dae09c"},
   {"debut":26,"genre":"ゲーム＆バラエティ","name":"無彩色のディストピア","dx":1,"lv":[3,6.5,10.8,13.4],"ico":"0757236de4820023"},
   {"debut":26,"genre":"ゲーム＆バラエティ","name":"Manifold Hypothesis","dx":1,"lv":[3,7.7,11.2,13.9],"ico":"17ae689c209fa74f"},
@@ -1796,7 +1796,7 @@
   {"debut":27,"genre":"オンゲキ＆CHUNITHM","name":"Elusive Enforcer","dx":1,"lv":[4,8,11.8,13.9],"ico":"308b1d82aec07df8"},
   {"debut":27,"genre":"オンゲキ＆CHUNITHM","name":"うたかたのせかいで","dx":1,"lv":[5,8.8,12.4,14.1],"ico":"0dc0527bbe7a310c"},
   {"debut":27,"genre":"オンゲキ＆CHUNITHM","name":"ガチ恋ラビリンス","dx":1,"lv":[4,7.5,11.9,13.8],"ico":"bdcf1920bf11dd67"},
-  {"debut":27,"genre":"maimai","name":"Lunatic Vibes (Reku Mochizuki Remix)","dx":1,"lv":[-4,-8,12.2,14]},
-  {"debut":27,"genre":"maimai","name":"Colorfull:Encounter (K-forest Remix)","dx":1,"lv":[-4,-8,-11.6,14]},
-  {"debut":27,"genre":"niconico＆ボーカロイド","name":"What's up? Pop!","dx":1,"lv":[-6,8.5,12,13.9,14.7]}
+  {"debut":27,"genre":"maimai","name":"Lunatic Vibes (Reku Mochizuki Remix)","dx":1,"lv":[-4,-8,12.2,14],"ico":"de9073c8be8d2f71"},
+  {"debut":27,"genre":"maimai","name":"Colorfull:Encounter (K-forest Remix)","dx":1,"lv":[-4,-8,-11.6,14],"ico":"70807d6ca6dc07f3"},
+  {"debut":27,"genre":"niconico＆ボーカロイド","name":"What's up? Pop!","dx":1,"lv":[6,8.5,12,13.9,14.7],"ico":"aa800376387ce910"}
 ]
